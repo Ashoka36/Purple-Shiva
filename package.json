@@ -1,0 +1,39 @@
+{
+  "name": "shiva-reset-retreat",
+  "version": "1.0.0",
+  "description": "Shiva's Reset Retreat - Transformative wellness experience in Palolem, Goa",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'No build required for static site'",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "yoga",
+    "retreat",
+    "goa",
+    "meditation",
+    "wellness",
+    "palolem",
+    "spiritual",
+    "static-site"
+  ],
+  "author": "Shiva's Reset Retreat",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ashoka36/aurora-retreat.git"
+  },
+  "homepage": "https://shiva-reset-retreat.onrender.com",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
